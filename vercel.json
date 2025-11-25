@@ -8,8 +8,8 @@
   ],
   "routes": [
     {
-      "src": "/api/insta/(.*)",
-      "dest": "app.py"
+      "src": "/api/insta/(?<username>.*)",
+      "dest": "/app.py"
     }
   ]
 }
